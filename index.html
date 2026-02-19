@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ölü Ozanlar Dərnəyi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">🎭 Ölü Ozanlar Dərnəyi</div>
+            <ul class="nav-menu">
+                <li><a href="#melumatlar">Məlumatlar</a></li>
+                <li><a href="#xeberler">Xəbərlər</a></li>
+                <li><a href="#menbe">Mənbələr</a></li>
+                <li><a href="#qaydalar">Qaydalar və Adminlər</a></li>
+                <li><a href="#istifadeciler">İstifadəçilər</a></li>
+                <li><a href="login.html" class="login-btn">Daxil ol</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- USER INFO -->
+    <div class="user-info" id="userInfo" style="display: none;">
+        <span id="welcomeMessage"></span>
+        <button onclick="logout()" class="logout-btn">Çıxış</button>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Xoş Gəlmisiniz</h1>
+            <p>Ölü Ozanlar Dərnəyi - Ədəbiyyat və Sənət Platforması</p>
+        </div>
+    </section>
+
+    <!-- MƏLUMATLAR -->
+    <section id="melumatlar" class="section">
+        <div class="container">
+            <h2 class="section-title">📚 Məlumatlar</h2>
+            <div class="posts-grid" id="melumatlarGrid">
+                <!-- Dinamik olaraq yüklənəcək -->
+            </div>
+        </div>
+    </section>
+
+    <!-- XƏBƏRLƏR -->
+    <section id="xeberler" class="section">
+        <div class="container">
+            <h2 class="section-title">📰 Xəbərlər</h2>
+            <div class="posts-grid" id="xeberlerGrid">
+                <!-- Dinamik olaraq yüklənəcək -->
+            </div>
+        </div>
+    </section>
+
+    <!-- MƏNBƏLƏR -->
+    <section id="menbe" class="section">
+        <div class="container">
+            <h2 class="section-title">🗂 Mənbələr</h2>
+            <div class="resources-list" id="menbelerList">
+                <!-- Dinamik olaraq yüklənəcək -->
+            </div>
+        </div>
+    </section>
+
+    <!-- QAYDALAR VƏ ADMİNLƏR -->
+    <section id="qaydalar" class="section">
+        <div class="container">
+            <h2 class="section-title">⚖️ Qaydalar və Adminlər</h2>
+            <div class="rules-content">
+                <div class="rules-box">
+                    <h3>📜 Qaydalar</h3>
+                    <ul>
+                        <li>Hörmət və etik davranış prinsiplərinə riayət edin</li>
+                        <li>Paylaşımlar orijinal və məzmunlu olmalıdır</li>
+                        <li>Spam və düzgün olmayan məlumat paylaşmayın</li>
+                        <li>İstifadəçi mesajları maksimum 500 simvol olmalıdır</li>
+                        <li>Adminlərin qərarlarına hörmətlə yanaşın</li>
+                    </ul>
+                </div>
+                <div class="rules-box">
+                    <h3>👑 Admin Heyəti</h3>
+                    <p>Platformamız peşəkar admin heyəti tərəfindən idarə olunur.</p>
+                    <p>Suallarınız olarsa bizimlə əlaqə saxlayın.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İSTİFADƏÇİLƏR -->
+    <section id="istifadeciler" class="section">
+        <div class="container">
+            <h2 class="section-title">💬 İstifadəçilər</h2>
+            
+            <!-- Mesaj yazma formu -->
+            <div class="message-form" id="messageForm" style="display: none;">
+                <h3>Mesaj Yazın</h3>
+                <textarea id="userMessage" placeholder="Mesajınızı yazın (maksimum 500 simvol)..." maxlength="500"></textarea>
+                <div class="char-counter">
+                    <span id="charCount">0</span>/500
+                </div>
+                <button onclick="sendMessage()" class="submit-btn">Göndər</button>
+            </div>
+
+            <div class="login-prompt" id="loginPrompt">
+                <p>Mesaj yazmaq üçün <a href="login.html">daxil olun</a></p>
+            </div>
+
+            <!-- İstifadəçi mesajları -->
+            <div class="messages-list" id="messagesList">
+                <!-- Dinamik olaraq yüklənəcək -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Ölü Ozanlar Dərnəyi. Bütün hüquqlar qorunur.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

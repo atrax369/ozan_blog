@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giriş - Ölü Ozanlar Dərnəyi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <h1>🎭</h1>
+                <h2>Ölü Ozanlar Dərnəyi</h2>
+                <p>Giriş edin</p>
+            </div>
+
+            <!-- İstifadəçi Girişi -->
+            <div class="login-form" id="userLoginForm">
+                <h3>İstifadəçi Girişi</h3>
+                <div class="form-group">
+                    <label for="userName">Adınız</label>
+                    <input type="text" id="userName" placeholder="Adınızı daxil edin">
+                </div>
+                <div class="form-group">
+                    <label for="userPassword">Şifrə</label>
+                    <input type="password" id="userPassword" placeholder="Şifrə təyin edin">
+                </div>
+                <button onclick="userLogin()" class="login-submit-btn">Daxil ol</button>
+                
+                <div class="login-divider">və ya</div>
+                
+                <button onclick="showAdminLogin()" class="admin-toggle-btn">👑 Admin olaraq daxil ol</button>
+            </div>
+
+            <!-- Admin Girişi -->
+            <div class="login-form" id="adminLoginForm" style="display: none;">
+                <h3>👑 Admin Girişi</h3>
+                <div class="form-group">
+                    <label for="adminName">Admin Adı</label>
+                    <input type="text" id="adminName" placeholder="Admin adınızı daxil edin">
+                </div>
+                <div class="form-group">
+                    <label for="adminCode">Admin Kodu</label>
+                    <input type="password" id="adminCode" placeholder="Admin kodunu daxil edin">
+                </div>
+                <button onclick="adminLogin()" class="login-submit-btn">Admin Girişi</button>
+                
+                <div class="login-divider">və ya</div>
+                
+                <button onclick="showUserLogin()" class="admin-toggle-btn">İstifadəçi olaraq daxil ol</button>
+            </div>
+
+            <div class="back-link">
+                <a href="index.html">← Ana səhifəyə qayıt</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
